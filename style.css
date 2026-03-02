@@ -1,0 +1,407 @@
+*
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background: fixed;
+            background-color:black ;
+            
+        }
+        .nav
+        {
+            height: 90px;
+            width: 89%;
+            background-color:
+#141921;
+            margin: 0px auto;
+            border-bottom-left-radius:20px ;
+            border-bottom-right-radius:20px ;  
+            position: sticky;
+            box-sizing: border-box;
+           
+        }
+        
+        .nav>div>ul
+        {
+            display: flex;
+            gap: 40px;
+            position: relative;
+            left: 20px;
+            top: 25px;
+        }
+        .nav>div>ul>li
+        {
+            list-style: none;
+        }
+        .nav>div>ul>li>a
+        {
+            text-decoration: none;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+            text-transform: capitalize;
+        }
+        .nav>div>ul>li>a:hover
+        {
+            background-color: white;
+            padding: 10px 10px;
+            border-radius: 10px;
+            color: black;
+        }
+        #none
+        {
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            text-transform: capitalize;
+        }
+        #icon
+        {
+            color: white;
+            margin-top: 4px;
+            margin-left: 70px;
+        }
+        #grid
+        {
+            color: white;
+            cursor: pointer;
+
+        }
+        #profile
+        {
+            color: white;
+            position: absolute;
+            left: 900px;
+            top: 5px;
+            
+        }
+        #profile:hover
+        {
+            border: 2px solid white;
+            padding: 2px 2px; 
+            border-radius: 50%;
+            cursor: pointer;
+
+        }
+        button
+        {
+            position: relative;
+            left: 250px;
+            bottom: 47px;
+            width: 110px;
+            padding: 10px;
+            text-transform: capitalize;
+            background-color: 
+#157bcf;
+            color: white;
+            border-radius: 10px;
+
+        }
+         button:hover
+         {
+            background-color: rgb(143, 138, 138);
+            cursor: pointer;
+         }
+
+        main>.main
+        {
+            width: 50% ;
+            height: 1000px;
+            background-color: #000;
+            
+         
+            
+        }
+        main>.main>h1
+        {
+            text-align: center;
+            position: relative;
+            top: 100px;
+            right: 30px;
+            font-size: 56px;
+            color: #ffff;
+            text-transform: capitalize;
+        }
+        main>.main>h3
+        {
+            position: absolute;
+            top: 300px;
+            left: 46px;
+            color: #ffff;
+            font-family: "Roboto", sans-serif;
+            
+
+        }
+         main>.main>.btn
+         {
+            margin-top: 260px;
+            margin-left: -220px;
+            width: 250px;
+            padding: 20px;
+            color: #000;
+            background-color: #ffff;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+            
+            
+         }
+         main>.main>.btn:hover
+         {
+
+            transform: scale(0.9);
+            color: rgb(150, 145, 145);
+            
+         }
+         img
+         {
+            position: absolute;
+            left: 750px;
+            width: 800px;
+            height: 1000px;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+            border-radius: 5px;
+         }
+         
+         .second-main>.text
+         {
+            position:absolute;
+            left: 40px;
+            font-size: 54px;
+            color: #ffff;
+            text-transform: capitalize;
+            margin-top: 250px;
+
+         }
+          .second-main>h3
+          {
+            padding: 35px; 
+             color: #ffff;
+            font-family: "Roboto", sans-serif;
+            font-size: 26px;
+            position: absolute;
+            top:850px;
+          }
+        #new-btn
+        {
+            position: relative;
+            top: 500px;
+            left: 44px;
+            width: 250px;
+            padding: 20px;
+            color: #000;
+            background-color: #ffff;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+            
+            
+        }
+
+         #new-btn:hover
+         {
+             transform: scale(0.9);
+            color: rgb(150, 145, 145);
+         }
+
+         .third-main
+         {
+            height: 700px;
+            width: 760px;
+            background-color: #000;
+         }
+          .third-main>.text2
+          {
+            padding: 43px;
+             font-size: 54px;
+            color: #ffff;
+            text-transform: capitalize;
+          }
+           .third-main>h3
+           {
+            margin-left: 35px;
+            color: #ffff;
+            font-family: "Roboto", sans-serif;
+            font-size: 23px; 
+           }
+           .third-main>#table
+           {
+            height: 700px;
+            width: 900px;
+            
+            position: absolute;
+            left: 760px;
+            margin-top: 20px;
+            margin-left: 20px;
+            
+
+           }
+
+           footer>.footer
+           {
+            height: 200px;
+            width: 100%;
+            background-color:rgb(74, 76, 74);
+           }
+           footer>.footer>h4
+           {
+            text-align: center;
+            padding-top: 20px;
+            color: 
+#ffffff;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            
+           }
+           footer>.footer>h5
+           {
+            padding-top: 15px;
+          font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 20px;
+           }
+          footer>.footer>h5>a
+          {
+            text-decoration: none;
+            
+            margin-left: 570px;
+            padding-top: 20px;
+          }
+           .h4
+           {
+            padding-top: 15px;
+          font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 15px;
+           }
+           .h4>a
+           {
+            text-decoration: none;
+            color: blue;
+            position: absolute;
+            left: 830px;
+           top: 1860px;
+            font-size: 20px;
+           }
+           .h3
+           {
+             padding-top: 15px;
+          font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 15px;
+           }
+           .h3>a
+           {
+            text-decoration: none;
+            color: blue;
+            position: absolute;
+            left: 900px;
+           top: 1860px;
+            font-size: 20px;
+           }
+           .h2
+           {
+            padding-top: 15px;
+          font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 15px;
+           }
+           .h2>a
+           {
+ text-decoration: none;
+            color: blue;
+            position: absolute;
+            left: 990px;
+           top: 1860px;
+            font-size: 20px;
+           }
+           #a
+           {
+            background-color: white;
+            text-decoration: none;
+            color: #000;
+           }
+           #a:hover
+           {
+            color: grey;
+           }
+
+           .footer>span>p
+           {
+            text-align: center;
+            position: relative;
+            bottom: 20px;
+            font-size: 16px;
+        
+           padding: 10px;
+           }
+
+           #button>.btn1
+           {
+            position: relative;
+            left: 900px;
+            top: 90px;
+            height: 180px;
+            width: 150px;
+           }
+           .third-main>#button>img
+           {
+            height: 137px;
+            width: 200px;
+            
+            position: absolute;
+            left: 800px;
+            top: 1200px;
+            cursor: pointer;
+            border: 3px solid blue;
+           }
+           
+
+           
+             .third-main>#button>.s-img
+           {
+            position: absolute;
+            left: 1040px; 
+            width: 200px;
+        }
+
+           
+           .third-main>#button>.t-img
+           {
+            position: absolute;
+            left: 1280px;
+           } 
+
+            .third-main>#button>.f-img
+           {
+            position: absolute;
+            top: 1400px;
+           } 
+        .third-main>#button>.f1-img
+        {
+            position: absolute;
+             left: 1040px;
+             top: 1400px;
+            
+        }
+
+        .third-main>#button>.s1-img
+        {
+            position: absolute;
+            left: 1290px;
+            top: 1400px;
+        }
+         .third-main>#button>.a-img
+        {
+            position: absolute;
+            left: 800px;
+            top: 1590px;
+        } 
+        
+         .third-main>#button>.b-img
+         {
+             position: absolute;
+            left: 1040px;
+            top: 1590px;
+         }  
+         .third-main>#button>.c-img
+         {
+            position: absolute;
+            left: 1290px;
+            top: 1590px;
+           
+         }

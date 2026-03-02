@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <style>
+        *
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+               }
+        .main
+        {
+            height: 100vh;
+            width: 100%;
+            background-color: 
+#ffffff;
+        }
+        .inner-main>img
+        {
+            margin-left: 45%;
+            margin-top: 10px;
+        }
+        .border-div
+        {
+            height: 400px;
+            width: 500px;
+            border: 1px solid black;
+            margin: 0px auto;
+            border-radius: 5px;
+        }
+        .inner-main>.border-div>h3
+        {
+            font-size: 30px;
+            padding: 30px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .border-div>form>h4
+        {
+            margin-left: 30px;
+            font-size: 20px;
+            font-weight: 700;
+        }
+        .border-div>form>input
+        {
+            margin-left: 30px;
+            width: 370px;
+            padding: 10px;
+            border-radius:2px ;
+        }
+        .border-div>form>button
+        {
+              
+              margin-left: 30px;
+              margin-top: 20px;
+            width: 370px;
+            padding: 10px;
+            border-radius:20px ;
+            background-color: yellow;
+            cursor:pointer;
+        }
+        .inner-main>.border-div>#h3
+        {
+            font-size: 15px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .inner-main>.border-div>h3>a
+        {
+            text-decoration: none;
+        }
+        p{
+            text-align: center;
+            margin-top: 20px;
+            font-size: 20px;
+        }
+        .account
+        {
+             margin-left: 550px;
+              margin-top: 20px;
+            width: 370px;
+            padding: 10px;
+            border-radius:20px ;
+            background-color: #ffffff;
+            cursor:pointer;
+        }
+        h6
+        {
+            margin-left: 500px;
+            margin-top: 30px;
+            font-size: 15px;
+            text-transform: capitalize;
+           
+        }
+        h6>a
+        {
+            text-decoration: none   ;
+            transition: 1s;
+        }
+         h6>a:hover
+         {
+            text-decoration: underline;
+            transition: 2s;
+         }
+         .text
+         {
+            position: absolute;
+            bottom: 80px;
+            left: 550px;
+            
+         }
+        
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="inner-main">
+
+            <img src="https://images-na.ssl-images-amazon.com/images/G/01/digital/PV_Logo_Landscape_Smile_Centred_Dark_Squid_Ink_RGB_150._TTD_.png" alt="">
+            <div class="border-div">
+                <h3>Sign in</h3>
+                <form action="">
+                    <h4>Email or mobile phone number</h4>
+                    <input type="text">
+                    <br>
+                    <button>continue</button>
+                </form>
+                <h3 id="h3">By continuing, you agree to the Amazon <a href=""> Conditions of Use and Privacy Notice.</h3></a>
+
+                <h3>
+                    <a href="">Need help? &downarrow;</a>
+                </h3>
+            </div>
+            <p>-------------New to Amazon?--------------</p>
+            <button class="account">Create your Amazon account</button>
+            <hr>
+            <h6><a href="">Terms and privacy Notice</a></h6>
+            <h6><a href="" style="position: relative;left: 200px; bottom: 46px;">Send Feedback</a></h6>
+            <h6><a href="" style="position: relative; left: 350px; bottom: 95px;">Help </a></h6>
+            <p class="text">© 1996-2025, Amazon.com, Inc. or its affiliates</p>
+        </div>
+        
+    </div>
+</body>
+</html>
